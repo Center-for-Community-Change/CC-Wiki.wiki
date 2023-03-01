@@ -2,7 +2,7 @@
 
 <details>
 <summary>
-[Compliance](https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance)
+<a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">[Compliance]</a>
 </summary>
 <br>
 Trilogy
