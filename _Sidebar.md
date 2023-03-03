@@ -1,20 +1,21 @@
 [Home](https://github.com/Center-for-Community-Change/CC-Wiki/wiki)
 
 <details>
-<summary>
-<a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a>
-</summary>
+<summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <br>
-Trilogy
+Trilogy Interactive
+El Tiempo Latino
+
 </details>
 
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Field">Field</a></summary>
 <details>
 <summary>Reporting</summary>
-<br>
-AV VAN <br>
-TS VAN <br>
-SV VAN
+<ul>
+<li>AV VAN <br>
+<li>TS VAN <br>
+<li>SV VAN
+</ul>
 </details>
 </details>
