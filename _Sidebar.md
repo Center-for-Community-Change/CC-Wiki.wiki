@@ -2,8 +2,9 @@
 
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
+<ul>
 <details>
-<summary>Cost Areas</summary>
+<li><summary>Cost Areas</summary>
 <ul>
 <li><details><summary>Digital Ads</summary>
 <ul>
@@ -18,14 +19,14 @@
 </ul>
 </details>
 <details>
-<summary>Centralization</summary>
+<li><summary>Centralization</summary>
 <ul>
 <li>Matching to Compliance Eyes
 <li>Internal Table
 </ul>
 </details>
 <details>
-<summary>Compliance Team Tracking</summary>
+<li><summary>Compliance Team Tracking</summary>
 <ul>
 <li>Compliance Eyes
 <li>Compliance Dashboard
