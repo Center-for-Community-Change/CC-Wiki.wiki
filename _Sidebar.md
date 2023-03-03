@@ -33,7 +33,6 @@
 </ul>
 </details>
 </details>
-
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Field">Field</a></summary>
 <details>
