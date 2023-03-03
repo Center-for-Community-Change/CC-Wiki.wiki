@@ -1,0 +1,1 @@
+Community Change supports the efforts of all network partners to run the strongest field programs possible. This section will cover the resources that the Community Change Electoral Data Team creates and maintains to support partner campaigns.
