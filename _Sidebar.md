@@ -4,8 +4,8 @@
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <details>
 <summary>Cost Areas</summary>
-<details>
 <ul>
+<details>
 <li><summary>Digital Ads</summary>
 <ul>
 <li>Trilogy Interactive
