@@ -13,8 +13,8 @@ Trilogy
 <details>
 <summary>Reporting</summary>
 <br>
-AV VAN
-TS VAN
+AV VAN <br>
+TS VAN <br>
 SV VAN
 </details>
 </details>
