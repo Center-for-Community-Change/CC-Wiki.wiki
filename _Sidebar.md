@@ -14,5 +14,7 @@ Trilogy
 <summary>Reporting</summary>
 <br>
 AV VAN
+TS VAN
+SV VAN
 </details>
 </details>
