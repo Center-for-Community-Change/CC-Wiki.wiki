@@ -3,8 +3,7 @@
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <ul>
-<details>
-<li><summary>Cost Areas</summary>
+<li><details><summary>Cost Areas</summary>
 <ul>
 <li><details><summary>Digital Ads</summary>
 <ul>
@@ -18,15 +17,13 @@
 <li>Event Expenses
 </ul>
 </details>
-<details>
-<li><summary>Centralization</summary>
+<li><details><summary>Centralization</summary>
 <ul>
 <li>Matching to Compliance Eyes
 <li>Internal Table
 </ul>
 </details>
-<details>
-<li><summary>Compliance Team Tracking</summary>
+<li><details><summary>Compliance Team Tracking</summary>
 <ul>
 <li>Compliance Eyes
 <li>Compliance Dashboard
