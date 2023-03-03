@@ -2,10 +2,37 @@
 
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
-<br>
-Trilogy Interactive
-El Tiempo Latino
-
+<details>
+<summary>Cost Areas<summary>
+<details>
+<ul>
+<li><summary>Digital Ads<summary>
+<ul>
+<li>Trilogy Interactive
+<li>El Tiempo Latino
+</ul>
+</details>
+<li>Staff Time
+<li>Impactive Texts
+<li>Vendor Invoices
+<li>Event Expenses
+</ul>
+</details>
+<details>
+<summary>Centralization</summary>
+<ul>
+<li>Matching to Compliance Eyes
+<li>Internal Table
+</ul>
+</details>
+<details>
+<summary>Compliance Team Tracking</summary>
+<ul>
+<li>Compliance Eyes
+<li>Compliance Dashboard
+<li>Compliance Alert
+</ul>
+</details>
 </details>
 
 <details>
