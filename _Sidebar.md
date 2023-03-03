@@ -5,8 +5,7 @@
 <details>
 <summary>Cost Areas</summary>
 <ul>
-<details>
-<li><summary>Digital Ads</summary>
+<li><details><summary>Digital Ads</summary>
 <ul>
 <li>Trilogy Interactive
 <li>El Tiempo Latino
