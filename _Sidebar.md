@@ -3,10 +3,10 @@
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <details>
-<summary>Cost Areas<summary>
+<summary>Cost Areas</summary>
 <details>
 <ul>
-<li><summary>Digital Ads<summary>
+<li><summary>Digital Ads</summary>
 <ul>
 <li>Trilogy Interactive
 <li>El Tiempo Latino
