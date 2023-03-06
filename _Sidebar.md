@@ -33,12 +33,13 @@
 </details>
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Field">Field</a></summary>
-<details>
-<summary>Reporting</summary>
+<ul>
+<li><details><summary>Reporting</summary>
 <ul>
 <li>AV VAN <br>
 <li>TS VAN <br>
 <li>SV VAN
 </ul>
 </details>
+</ul>
 </details>
