@@ -1,9 +1,9 @@
-# Digital Ads
+### Digital Ads
 
-# Staff Time
+### Staff Time
 
-# Impactive Texts
+### Impactive Texts
 
-# Vendor Invoices
+### Vendor Invoices
 
-# Event Expenses
+### Event Expenses
