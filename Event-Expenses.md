@@ -1,5 +1,5 @@
 ## Miscellaneous Expenses Tab
-Miscellaneous, one-off expenses that constitute expressed advocacy for candidates are logged in the Miscellaneous Expenses Tab of the Compliance Sheet. These include but are not limited to: contracts to do expressed advocacy phone banking with Stones Phones, contracts with field vendors to knock doors with an expressed advocacy message. The fields that must be filled in this sheet with each record are:
+Miscellaneous, one-off expenses that constitute expressed advocacy for candidates are logged in the Miscellaneous Expenses Tab of the Compliance Sheet. These include but are not limited to: expenses incurred for the execution of an event in support of a candidate, contracts with field vendors to knock doors with an expressed advocacy message. The fields that must be filled in this sheet with each record are:
 
 - 2-letter State Code of the State where the candidate is running for office
 - Last Name of the candidate (matching their last name as presented in the Compliance Sheet > Candidates Tab)
