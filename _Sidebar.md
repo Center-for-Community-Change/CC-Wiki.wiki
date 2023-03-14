@@ -7,7 +7,7 @@
 <ul>
 <li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Digital-Ads">Digital Ads</a></summary>
 <ul>
-<li>Trilogy Interactive
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Trilogy-Interactive">Trilogy Interactive</a>
 <li>El Tiempo Latino
 </ul>
 </details>
