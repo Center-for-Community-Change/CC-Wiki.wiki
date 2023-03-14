@@ -12,9 +12,9 @@
 </ul>
 </details>
 <li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Staff-Time">Staff Time</a>
-<li>Impactive Texts
-<li>Vendor Invoices
-<li>Event Expenses
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Impactive-Texts">Impactive Texts</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Vendor-Invoices">Vendor Invoices</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Event-Expenses">Event Expenses</a>
 </ul>
 </details>
 <li><details><summary>Centralization</summary>
