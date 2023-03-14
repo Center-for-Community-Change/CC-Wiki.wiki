@@ -11,7 +11,7 @@
 <li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/El-Tiempo-Latino">El Tiempo Latino</a>
 </ul>
 </details>
-<li>Staff Time
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Staff-Time">Staff Time</a>
 <li>Impactive Texts
 <li>Vendor Invoices
 <li>Event Expenses
