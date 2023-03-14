@@ -3,18 +3,18 @@
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <ul>
-<li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Cost-Areas">Cost Areas</a></summary>
+<li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Cost-Areas">Cost Areas</a></summary>
 <ul>
-<li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Digital-Ads">Digital Ads</a></summary>
+<li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Digital-Ads">Digital Ads</a></summary>
 <ul>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Trilogy-Interactive">Trilogy Interactive</a>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/El-Tiempo-Latino">El Tiempo Latino</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Trilogy-Interactive">Trilogy Interactive</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---El-Tiempo-Latino">El Tiempo Latino</a>
 </ul>
 </details>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Staff-Time">Staff Time</a>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Impactive-Texts">Impactive Texts</a>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Vendor-Invoices">Vendor Invoices</a>
-<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Event-Expenses">Event Expenses</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Staff-Time">Staff Time</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Impactive-Texts">Impactive Texts</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Vendor-Invoices">Vendor Invoices</a>
+<li><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance---Event-Expenses">Event Expenses</a>
 </ul>
 </details>
 <li><details><summary>Centralization</summary>
