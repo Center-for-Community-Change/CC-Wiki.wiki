@@ -3,7 +3,7 @@
 <details>
 <summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Compliance">Compliance</a></summary>
 <ul>
-<li><details><summary>Cost Areas</summary>
+<li><details><summary><a href="https://github.com/Center-for-Community-Change/CC-Wiki/wiki/Digital-Ads">Cost Areas</a></summary>
 <ul>
 <li><details><summary>Digital Ads</summary>
 <ul>
